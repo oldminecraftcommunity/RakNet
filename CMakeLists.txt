@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 2.6)
+cmake_minimum_required(VERSION 3.16)
 
 set(DISABLE_EXAMPLES "TRUE" CACHE BOOL "Disable examples?")
 set(DISABLE_STATICLIB "FALSE" CACHE BOOL "Disable Static Library?")
